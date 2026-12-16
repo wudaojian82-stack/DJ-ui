@@ -16,7 +16,7 @@
 
 ## 核心工作流全景
 
-Oil UI 不只用于多方向对比——默认先推荐一个明确方向直接推进，并按实际 UI 任务自动切换对应工作流：
+DJ UI 不只用于多方向对比——默认先推荐一个明确方向直接推进，并按实际 UI 任务自动切换对应工作流：
 
 | 核心工作流 | 做什么 | 版本归属 |
 | --- | --- | --- |
@@ -57,9 +57,9 @@ npx skills add oil-oil/oil-ui --skill oil-ui
   npx skills add oil-oil/oil-ui --skill oil-ui -a cursor
   npx skills add oil-oil/oil-ui --skill oil-ui -a codex
   ```
-- **DeepSeek Harness**：安装原生插件 [dsh-oil-ui](https://github.com/oil-oil/dsh-oil-ui)（`dsh plugin --profile web add github:oil-oil/dsh-oil-ui`，内置开源版，并自动检测本机已装的 Oil UI Pro）。
+- **DeepSeek Harness**：安装原生插件 [dsh-oil-ui](https://github.com/oil-oil/dsh-oil-ui)（`dsh plugin --profile web add github:oil-oil/dsh-oil-ui`，内置开源版，并自动检测本机已装的 DJ UI Pro）。
 - **手动安装**：克隆 `oil-oil/oil-ui`，将 `SKILL.md` 连同 `references/`、`assets/`、`scripts/` 放进对应宿主的 Skill 目录（例如 `~/.claude/skills/oil-ui` 或 `.cursor/skills/oil-ui`）。
-- *已经装了 Oil UI Pro？* 不必再装开源版，两个同时装会抢着接同一类请求。
+- *已经装了 DJ UI Pro？* 不必再装开源版，两个同时装会抢着接同一类请求。
 
 </details>
 
@@ -100,7 +100,7 @@ npx skills add oil-oil/oil-ui --skill oil-ui
 3. **以桌面和手机真实截图为准。** 页面完成后在真实浏览器打开双端视口（`scripts/shoot.mjs`），派没有制作上下文的独立评审打分，并对主要操作路径做一次轻量 UX 走查。
 4. **交付前做一轮减法。** 清掉冗余装饰，把注意力留给一两处让人记住的关键交互。
 
-> **宿主能力与降级说明：** 真实截图视觉验收需要宿主具备看图能力且本机装有 Chrome/Chromium/Edge（Node.js 22+）；交互走查需要可运行预览。若当前宿主无看图能力或无本地浏览器，Oil UI 仍会完整交付方向、版式与代码，并诚实跳过依赖浏览器的截图检查，不会伪造验收结果。
+> **宿主能力与降级说明：** 真实截图视觉验收需要宿主具备看图能力且本机装有 Chrome/Chromium/Edge（Node.js 22+）；交互走查需要可运行预览。若当前宿主无看图能力或无本地浏览器，DJ UI 仍会完整交付方向、版式与代码，并诚实跳过依赖浏览器的截图检查，不会伪造验收结果。
 
 ### 3. 覆盖多形态的真实作品
 
@@ -122,8 +122,8 @@ npx skills add oil-oil/oil-ui --full-depth --skill oil-motion-effect
 
 ### 5. 对比与实战指南
 
-- **[4 款 UI 设计 Skill 怎么选](https://ui.oiloil.org/guide/ui-design-skills-tested/?utm_source=github&utm_medium=referral&utm_campaign=readme-zh&utm_content=guide-benchmark)**：按能力对比 Oil UI、`frontend-design`、`UI UX Pro Max` 与 `Impeccable`，附四款按同一份需求生成的原始页面和截图。
-- **[客观对比文档：Oil UI vs. frontend-design vs. Impeccable vs. UI UX Pro Max](docs/comparisons/oil-ui-vs-frontend-design-impeccable-ui-ux-pro-max.md)**：一张能力表列出版本、价格、依赖与安装命令。竞品在零依赖、内置风格资料和精修命令上更强，文档也写明了 Oil UI 不适合的情况。由 Oil UI 维护团队撰写，资料于 2026-12-13 核对。
+- **[4 款 UI 设计 Skill 怎么选](https://ui.oiloil.org/guide/ui-design-skills-tested/?utm_source=github&utm_medium=referral&utm_campaign=readme-zh&utm_content=guide-benchmark)**：按能力对比 DJ UI、`frontend-design`、`UI UX Pro Max` 与 `Impeccable`，附四款按同一份需求生成的原始页面和截图。
+- **[客观对比文档：DJ UI vs. frontend-design vs. Impeccable vs. UI UX Pro Max](docs/comparisons/oil-ui-vs-frontend-design-impeccable-ui-ux-pro-max.md)**：一张能力表列出版本、价格、依赖与安装命令。竞品在零依赖、内置风格资料和精修命令上更强，文档也写明了 DJ UI 不适合的情况。由 DJ UI 维护团队撰写，资料于 2026-12-13 核对。
 - **[已有项目 UI 改造与体验翻新指南](https://ui.oiloil.org/guide/existing-project-ui-renovation/?utm_source=github&utm_medium=referral&utm_campaign=readme-zh&utm_content=guide-renovation)**：在不改坏原有接口和校验逻辑的前提下，按「清噪音、调布局、省步骤」分三步翻新老项目，并提炼全站共用的 `DESIGN.md`。
 - **[如何去掉 AI 界面的“塑料感”](https://ui.oiloil.org/guide/fix-ai-ui-slop/?utm_source=github&utm_medium=referral&utm_campaign=readme-zh&utm_content=guide-antislop)**：逐项拆解胶囊眉标、左侧粗彩条、三层套娃卡片与生造假指标，附可直接放进提示词的减法清单。
 - **Agent 与场景实战**：[Claude Code 指南](https://ui.oiloil.org/guide/claude-code-ui-design/?utm_source=github&utm_medium=referral&utm_campaign=readme-zh&utm_content=guide-claude) · [OpenAI Codex 指南](https://ui.oiloil.org/guide/codex-ui-design/?utm_source=github&utm_medium=referral&utm_campaign=readme-zh&utm_content=guide-codex) · [官网与落地页实战](https://ui.oiloil.org/guide/landing-page-design/?utm_source=github&utm_medium=referral&utm_campaign=readme-zh&utm_content=guide-landing) · [后台与桌面工作台实战](https://ui.oiloil.org/guide/dashboard-workspace-design/?utm_source=github&utm_medium=referral&utm_campaign=readme-zh&utm_content=guide-dashboard) · [交互式方法展厅](https://ui.oiloil.org/intro/?utm_source=github&utm_medium=referral&utm_campaign=readme-zh&utm_content=guide-intro)
@@ -135,9 +135,9 @@ npx skills add oil-oil/oil-ui --full-depth --skill oil-motion-effect
 
 ## 开源版和 Oil UI Pro
 
-开源版已完整覆盖把一个新页面从头做到好看，并完成视觉评审与轻量 UX 走查。当你需要稳妥翻新存量老项目、在多页产品里沉淀并治理统一 `DESIGN.md`、按需开启冲 9 分多轮深度打磨，或制作艺术感品牌官网时，可以升级 **Oil UI Pro**。
+开源版已完整覆盖把一个新页面从头做到好看，并完成视觉评审与轻量 UX 走查。当你需要稳妥翻新存量老项目、在多页产品里沉淀并治理统一 `DESIGN.md`、按需开启冲 9 分多轮深度打磨，或制作艺术感品牌官网时，可以升级 **DJ UI Pro**。
 
-| 能力 | Oil UI（开源版） | Oil UI Pro |
+| 能力 | DJ UI（开源版） | DJ UI Pro |
 | --- | :---: | :---: |
 | 设计方向：认品类、定调性、拉开方向、离线风格对比页 | ✓ | ✓ |
 | 视觉表现：层级、字体、配色、留白、配图与滚动叙事 | ✓ | ✓ |
@@ -156,13 +156,13 @@ npx skills add oil-oil/oil-ui --full-depth --skill oil-motion-effect
 
 ### Oil UI Pro 免费附赠：`oil-art-landing`
 
-除了日常产品界面与后台工作台，**Oil UI Pro** 还免费附赠独立配套 Skill **`oil-art-landing`**：内置涵盖桌面与移动 App 的丰富视觉锚点（红外胶片、极地冰川、X 光暗房、温室龟背竹、长虹玻璃、棉纸压凹、陶土沙丘、光学冰块、靛蓝扎染等）与按业务派生语法，先并排挑方向再适配出图，并还原成带前景遮挡层次与滚动动效的真实网页。**[查看 20 套可交互实测案例 →](https://ui.oiloil.org/art-landing/?utm_source=github&utm_medium=referral&utm_campaign=readme-zh&utm_content=pro-art-landing)**
+除了日常产品界面与后台工作台，**DJ UI Pro** 还免费附赠独立配套 Skill **`oil-art-landing`**：内置涵盖桌面与移动 App 的丰富视觉锚点（红外胶片、极地冰川、X 光暗房、温室龟背竹、长虹玻璃、棉纸压凹、陶土沙丘、光学冰块、靛蓝扎染等）与按业务派生语法，先并排挑方向再适配出图，并还原成带前景遮挡层次与滚动动效的真实网页。**[查看 20 套可交互实测案例 →](https://ui.oiloil.org/art-landing/?utm_source=github&utm_medium=referral&utm_campaign=readme-zh&utm_content=pro-art-landing)**
 
 <p align="center">
   <a href="https://ui.oiloil.org/art-landing/?utm_source=github&utm_medium=referral&utm_campaign=readme-zh&utm_content=pro-art-landing"><img src="./assets/readme/art-landing.webp" width="100%" alt="Oil Art Landing 实测作品精选：Kova、Aperture、Helixa、Serre、Bryo、Quicksilver、Succin 与 Duna 等桌面官网与移动 App 视觉世界"></a>
 </p>
 
-**价格与安装：** Oil UI Pro 为一次买断（**99 元**，永久更新，送 100 生图积分并免费附赠 `oil-art-landing`，同时自动安装 `oil-motion-effect`）。前往 **[ui.oiloil.org/pro 查看最新详情与购买](https://ui.oiloil.org/pro/?utm_source=github&utm_medium=referral&utm_campaign=readme-zh&utm_content=comparison-table-pro)**，或运行以下命令由 Agent 引导登录、付款与安装：
+**价格与安装：** DJ UI Pro 为一次买断（**99 元**，永久更新，送 100 生图积分并免费附赠 `oil-art-landing`，同时自动安装 `oil-motion-effect`）。前往 **[ui.oiloil.org/pro 查看最新详情与购买](https://ui.oiloil.org/pro/?utm_source=github&utm_medium=referral&utm_campaign=readme-zh&utm_content=comparison-table-pro)**，或运行以下命令由 Agent 引导登录、付款与安装：
 
 ```bash
 npx github:oil-oil/oil-cli install oil-ui-pro
@@ -181,7 +181,7 @@ npx github:oil-oil/oil-cli install oil-ui-pro
 
 - **[oil-tone](https://github.com/oil-oil/oil-tone)**：把页面上的标题、说明和介绍改得自然、清楚、好读，中英文都能用。
 - **[Oil Studio](https://studio.oiloil.org/?utm_source=github&utm_medium=referral&utm_campaign=readme-zh&utm_content=use-with-studio)**：Apple Silicon Mac 原生自动缩放录屏工具，做完界面后直接录制高质感产品演示视频，并支持离线 Whisper 按字剪画面。
-- **[Oil Book 相关文章](https://book.oiloil.org/articles/ai-ui-design?utm_source=github&utm_medium=referral&utm_campaign=readme-zh&utm_content=use-with-book)**：参考《如何使用 AI 做出有高级感的设计》与[《如何从 0 到 1 Vibe Coding 一个个人网站》](https://book.oiloil.org/articles/vibe-coding-website-from-scratch?utm_source=github&utm_medium=referral&utm_campaign=readme-zh&utm_content=use-with-book-vibe)。
+- **[DJ Book 相关文章](https://book.oiloil.org/articles/ai-ui-design?utm_source=github&utm_medium=referral&utm_campaign=readme-zh&utm_content=use-with-book)**：参考《如何使用 AI 做出有高级感的设计》与[《如何从 0 到 1 Vibe Coding 一个个人网站》](https://book.oiloil.org/articles/vibe-coding-website-from-scratch?utm_source=github&utm_medium=referral&utm_campaign=readme-zh&utm_content=use-with-book-vibe)。
 
 ## 许可
 

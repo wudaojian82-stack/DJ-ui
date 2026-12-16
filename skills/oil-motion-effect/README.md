@@ -1,6 +1,6 @@
 # oil-motion-effect
 
-Oil UI（开源版 `oil-ui` 或 `oil-ui-pro`）的配套动效 Skill，专管网页与 App 的**界面动效**：按下与开关反馈、状态切换、弹层与页面转场、首屏出场、列表增删、数字变化，以及跟着滚动和指针走的界面编排。介绍与演示见 [ui.oiloil.org/motion-effect](https://ui.oiloil.org/motion-effect/?utm_source=github&utm_medium=referral&utm_campaign=motion-effect-readme)。
+DJ UI（开源版 `oil-ui` 或 `oil-ui-pro`）的配套动效 Skill，专管网页与 App 的**界面动效**：按下与开关反馈、状态切换、弹层与页面转场、首屏出场、列表增删、数字变化，以及跟着滚动和指针走的界面编排。介绍与演示见 [ui.oiloil.org/motion-effect](https://ui.oiloil.org/motion-effect/?utm_source=github&utm_medium=referral&utm_campaign=motion-effect-readme)。
 
 ## 安装与使用
 
@@ -10,7 +10,7 @@ Oil UI（开源版 `oil-ui` 或 `oil-ui-pro`）的配套动效 Skill，专管网
 npx skills add oil-oil/oil-ui --full-depth --skill oil-motion-effect
 ```
 
-已购 **Oil UI Pro** 的用户通过 `oil-cli` 安装或更新时也会自动装上：
+已购 **DJ UI Pro** 的用户通过 `oil-cli` 安装或更新时也会自动装上：
 
 ```sh
 npx github:oil-oil/oil-cli install oil-ui-pro
@@ -31,6 +31,6 @@ npx github:oil-oil/oil-cli install oil-ui-pro
 
 ## 适用边界
 
-- 页面视觉、排版和设计方向交给 Oil UI（开源版 `oil-ui` 或 `oil-ui-pro`）。
+- 页面视觉、排版和设计方向交给 DJ UI（开源版 `oil-ui` 或 `oil-ui-pro`）。
 - 角色转身、产品拆解、镜头穿越这类必须靠 AI 生成视频或序列帧的动画不在本 Skill 范围内。
 - `motion_check.mjs` 只统计浏览器管理的动画（CSS 过渡、CSS 动画、Web Animations 及基于它们的动效库）；每帧用脚本改样式的动画、Canvas 和 WebGL 只出现在逐帧图里。

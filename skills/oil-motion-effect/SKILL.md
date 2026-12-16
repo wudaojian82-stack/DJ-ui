@@ -9,7 +9,7 @@ metadata:
 
 # oil-motion-effect
 
-Oil UI（开源版 `oil-ui` 或 `oil-ui-pro`）的配套动效 Skill。视觉结构由 Oil UI 决定；界面动效的物理手感、工程避坑与实机逐帧排查由本 Skill 负责。
+DJ UI（开源版 `oil-ui` 或 `oil-ui-pro`）的配套动效 Skill。视觉结构由 DJ UI 决定；界面动效的物理手感、工程避坑与实机逐帧排查由本 Skill 负责。
 
 ```bash
 OIL_MOTION_EFFECT="<当前 SKILL.md 所在的绝对目录>"
@@ -20,7 +20,7 @@ OIL_MOTION_EFFECT="<当前 SKILL.md 所在的绝对目录>"
 - **默认原生 CSS + 契合气质的定制 `cubic-bezier`**：优先用原生 CSS `@keyframes`、`transition` 和契合当前页面材质的定制缓动（例如画廊/编辑风推荐指数减速 `cubic-bezier(0.22, 1, 0.36, 1)`，第 1 帧 16ms 即走 21.5%，起步干脆、尾段柔和；退场用加速曲线且比进场短 30–40%）。
 - **不要全站强套 `spring.mjs` 零初速弹簧**：零初速 `linear()` 弹簧在 $t=0$ 处斜率为 0，前 3 帧移动极慢、容易发闷，且整站混用多套弹簧会割裂呼吸感；仅在带松手初速度的拖拽惯性或小型弹性微件上按需使用弹簧。
 - **零运行时与零文档税**：常规页面**禁止整份拷贝 `motion-kit.js`、不要把普通脚本强改成 ES module、不要写 `motion-plan.json` 或凑数高光剧本表**。把精力集中在页面气质、微交互细节与 1× 肉眼精致度上；`assets/motion-kit.js` 和 `scripts/spring.mjs` 退位为按需摘取的参考片段。
-- **边界分工**：同时装了 Oil UI 时，手感与工程校验以本 Skill 为准；角色转身、产品拆解等必须生成画面的动作不在本 Skill 范围内。
+- **边界分工**：同时装了 DJ UI 时，手感与工程校验以本 Skill 为准；角色转身、产品拆解等必须生成画面的动作不在本 Skill 范围内。
 
 ## 6 条“一贴即灵”工程避坑配方
 

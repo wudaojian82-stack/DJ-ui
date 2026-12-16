@@ -16,7 +16,7 @@ Full-lifecycle UI/UX design skill for AI coding agents—covering **0→1 interf
 
 ## Core Workflows
 
-Oil UI is not just a comparison generator—by default it recommends one clear visual direction and builds cleanly, switching workflows to match whatever UI task you hand it:
+DJ UI is not just a comparison generator—by default it recommends one clear visual direction and builds cleanly, switching workflows to match whatever UI task you hand it:
 
 | Workflow | What it does | Edition |
 | --- | --- | --- |
@@ -57,9 +57,9 @@ Install oil-ui for me by running: npx skills add oil-oil/oil-ui --skill oil-ui
   npx skills add oil-oil/oil-ui --skill oil-ui -a cursor
   npx skills add oil-oil/oil-ui --skill oil-ui -a codex
   ```
-- **DeepSeek Harness**: Install the native plugin [dsh-oil-ui](https://github.com/oil-oil/dsh-oil-ui) (`dsh plugin --profile web add github:oil-oil/dsh-oil-ui`), which bundles the open-source edition and detects local Oil UI Pro installations automatically.
+- **DeepSeek Harness**: Install the native plugin [dsh-oil-ui](https://github.com/oil-oil/dsh-oil-ui) (`dsh plugin --profile web add github:oil-oil/dsh-oil-ui`), which bundles the open-source edition and detects local DJ UI Pro installations automatically.
 - **Manual install**: Clone `oil-oil/oil-ui` and copy `SKILL.md`, `references/`, `assets/`, and `scripts/` into your host's skill directory (for example `~/.claude/skills/oil-ui` or `.cursor/skills/oil-ui`).
-- *Already have Oil UI Pro?* Do not install the open-source edition alongside it—both match the same requests.
+- *Already have DJ UI Pro?* Do not install the open-source edition alongside it—both match the same requests.
 
 </details>
 
@@ -85,7 +85,7 @@ Share any brand assets, screenshots, or existing files you have. Intermediate dr
 
 ### 1. Side-by-side 3-direction comparison
 
-By default, Oil UI recommends one clear direction and confirms before building. When you ask to compare, it generates a portable offline HTML comparison page (`scripts/build_explorer.py`) where any two directions may share **at most one trait** across layout, typography, palette, and visual anchor—preventing color-swapped clones.
+By default, DJ UI recommends one clear direction and confirms before building. When you ask to compare, it generates a portable offline HTML comparison page (`scripts/build_explorer.py`) where any two directions may share **at most one trait** across layout, typography, palette, and visual anchor—preventing color-swapped clones.
 
 <p align="center">
   <img src="./assets/readme/proof-compare.en.webp" width="100%" alt="Built-in English style comparison page showing three genuinely distinct directions for Atelier Volders De Drievoet: 01 Grain and Tenon, 02 River Timber, and 03 The Wedged Oak, with Compare/Single and Desktop 1280/Mobile 390 controls">
@@ -95,12 +95,12 @@ Candidates can be HTML files, images, or running `localhost` dev servers (with t
 
 ### 2. Real-browser inspection & lightweight UX walkthrough
 
-1. **Name the product and pick a concrete north star.** Before writing CSS, Oil UI identifies the product category, studies real peers, and anchors the design in a concrete material, setting, or visual system instead of generic adjectives.
+1. **Name the product and pick a concrete north star.** Before writing CSS, DJ UI identifies the product category, studies real peers, and anchors the design in a concrete material, setting, or visual system instead of generic adjectives.
 2. **Match screen one to the user's task.** Dashboards, tools, and catalogs open directly on real content and controls; only persuasion and brand pages get a choreographed opening layout.
 3. **Inspect real desktop & mobile screens.** After building, it opens desktop and mobile viewports (`scripts/shoot.mjs`), dispatches an isolated reviewer without build-history bias to score hierarchy and readability, and runs a lightweight UX walkthrough across primary flows.
 4. **Finish with a subtraction pass.** Strips decorative filler while keeping one or two memorable moments sharp.
 
-> **Host capability & fallback:** Visual screenshot scoring requires an agent with image viewing plus local Chrome/Chromium/Edge (Node.js 22+); interactive walkthroughs require a runnable preview. On hosts without vision or a local browser, Oil UI still delivers the direction, layout, and code cleanly and skips screenshot-dependent checks rather than fabricating results.
+> **Host capability & fallback:** Visual screenshot scoring requires an agent with image viewing plus local Chrome/Chromium/Edge (Node.js 22+); interactive walkthroughs require a runnable preview. On hosts without vision or a local browser, DJ UI still delivers the direction, layout, and code cleanly and skips screenshot-dependent checks rather than fabricating results.
 
 ### 3. Real outputs across product forms
 
@@ -122,8 +122,8 @@ npx skills add oil-oil/oil-ui --full-depth --skill oil-motion-effect
 
 ### 5. Comparisons & playbooks
 
-- **[4 UI Design Skills Compared: How to Choose](https://ui.oiloil.org/en/guide/ui-design-skills-tested/?utm_source=github&utm_medium=referral&utm_campaign=readme-en&utm_content=guide-benchmark)**: Oil UI, `frontend-design`, `UI UX Pro Max` and `Impeccable` compared by capability, with the original pages and screenshots each one generated from the same brief.
-- **[Objective comparison: Oil UI vs. frontend-design vs. Impeccable vs. UI UX Pro Max](docs/comparisons/oil-ui-vs-frontend-design-impeccable-ui-ux-pro-max.md)**: One capability table with versions, prices, dependencies and install commands. Competitors lead on zero dependencies, bundled style data and refinement commands, and the document lists where Oil UI is the wrong pick. Written by the Oil UI maintainers; facts checked 2026-12-13.
+- **[4 UI Design Skills Compared: How to Choose](https://ui.oiloil.org/en/guide/ui-design-skills-tested/?utm_source=github&utm_medium=referral&utm_campaign=readme-en&utm_content=guide-benchmark)**: DJ UI, `frontend-design`, `UI UX Pro Max` and `Impeccable` compared by capability, with the original pages and screenshots each one generated from the same brief.
+- **[Objective comparison: DJ UI vs. frontend-design vs. Impeccable vs. UI UX Pro Max](docs/comparisons/oil-ui-vs-frontend-design-impeccable-ui-ux-pro-max.md)**: One capability table with versions, prices, dependencies and install commands. Competitors lead on zero dependencies, bundled style data and refinement commands, and the document lists where DJ UI is the wrong pick. Written by the DJ UI maintainers; facts checked 2026-12-13.
 - **[Refreshing Existing Project UI Without Breaking Logic](https://ui.oiloil.org/en/guide/existing-project-ui-renovation/?utm_source=github&utm_medium=referral&utm_campaign=readme-en&utm_content=guide-renovation)**: Three-step brownfield workflow (clear noise, fix layout, trim clicks) plus extracting a repo-wide `DESIGN.md`.
 - **[Fixing Generic "AI Slop" UI](https://ui.oiloil.org/en/guide/fix-ai-ui-slop/?utm_source=github&utm_medium=referral&utm_campaign=readme-en&utm_content=guide-antislop)**: Concrete subtraction checklist for removing eyebrow pills, 4px accent bars, nested card wrappers, and invented metrics.
 - **Agent & scenario guides**: [Claude Code](https://ui.oiloil.org/en/guide/claude-code-ui-design/?utm_source=github&utm_medium=referral&utm_campaign=readme-en&utm_content=guide-claude) · [OpenAI Codex](https://ui.oiloil.org/en/guide/codex-ui-design/?utm_source=github&utm_medium=referral&utm_campaign=readme-en&utm_content=guide-codex) · [SaaS Landing Pages](https://ui.oiloil.org/en/guide/landing-page-design/?utm_source=github&utm_medium=referral&utm_campaign=readme-en&utm_content=guide-landing) · [Dashboards & Workspaces](https://ui.oiloil.org/en/guide/dashboard-workspace-design/?utm_source=github&utm_medium=referral&utm_campaign=readme-en&utm_content=guide-dashboard) · [Interactive Walkthrough](https://ui.oiloil.org/en/intro/?utm_source=github&utm_medium=referral&utm_campaign=readme-en&utm_content=guide-intro)
@@ -135,9 +135,9 @@ npx skills add oil-oil/oil-ui --full-depth --skill oil-motion-effect
 
 ## Open Source vs. Oil UI Pro
 
-The open-source edition covers designing a new page from a blank start through visual review and a lightweight UX walkthrough. Upgrade to **Oil UI Pro** when you are renovating an existing codebase without breaking logic, governing a shared `DESIGN.md` across multi-page products, running optional multi-round polish loops, or building art-directed brand landing pages.
+The open-source edition covers designing a new page from a blank start through visual review and a lightweight UX walkthrough. Upgrade to **DJ UI Pro** when you are renovating an existing codebase without breaking logic, governing a shared `DESIGN.md` across multi-page products, running optional multi-round polish loops, or building art-directed brand landing pages.
 
-| Capability | Oil UI (Open Source) | Oil UI Pro |
+| Capability | DJ UI (Open Source) | DJ UI Pro |
 | --- | :---: | :---: |
 | Design direction: category framing, tone, distinct directions, comparison page | ✓ | ✓ |
 | Visual craft: hierarchy, typography, color, spacing, imagery, scroll storytelling | ✓ | ✓ |
@@ -156,13 +156,13 @@ The open-source edition covers designing a new page from a blank start through v
 
 ### Included Free with Pro: `oil-art-landing`
 
-Beyond product UI and workspaces, **Oil UI Pro** includes the standalone companion skill **`oil-art-landing`** at no extra cost: a library of desktop and mobile visual anchors (infrared film, polar glacier, X-ray darkroom, sunlit conservatory, fluted glass, cotton letterpress, terracotta dunes, optical ice, indigo shibori, and more) with a derivation grammar to compare 3 directions and hand off clean foreground-occlusion layers into live code. **[Explore 20 interactive live examples →](https://ui.oiloil.org/en/art-landing/?utm_source=github&utm_medium=referral&utm_campaign=readme-en&utm_content=pro-art-landing)**
+Beyond product UI and workspaces, **DJ UI Pro** includes the standalone companion skill **`oil-art-landing`** at no extra cost: a library of desktop and mobile visual anchors (infrared film, polar glacier, X-ray darkroom, sunlit conservatory, fluted glass, cotton letterpress, terracotta dunes, optical ice, indigo shibori, and more) with a derivation grammar to compare 3 directions and hand off clean foreground-occlusion layers into live code. **[Explore 20 interactive live examples →](https://ui.oiloil.org/en/art-landing/?utm_source=github&utm_medium=referral&utm_campaign=readme-en&utm_content=pro-art-landing)**
 
 <p align="center">
   <a href="https://ui.oiloil.org/en/art-landing/?utm_source=github&utm_medium=referral&utm_campaign=readme-en&utm_content=pro-art-landing"><img src="./assets/readme/art-landing.webp" width="100%" alt="Oil Art Landing examples included with Oil UI Pro: Kova, Aperture, Helixa, Serre, Bryo, Quicksilver, Succin, and Duna desktop and mobile landing pages"></a>
 </p>
 
-**Pricing & install:** Oil UI Pro is a one-time purchase (**$19.99** with lifetime updates, 100 image-generation credits, `oil-art-landing` included free, and `oil-motion-effect` auto-installed). See **[current details & checkout at ui.oiloil.org/en/pro](https://ui.oiloil.org/en/pro/?utm_source=github&utm_medium=referral&utm_campaign=readme-en&utm_content=comparison-table-pro)**, or let your agent guide sign-in, payment, and setup:
+**Pricing & install:** DJ UI Pro is a one-time purchase (**$19.99** with lifetime updates, 100 image-generation credits, `oil-art-landing` included free, and `oil-motion-effect` auto-installed). See **[current details & checkout at ui.oiloil.org/en/pro](https://ui.oiloil.org/en/pro/?utm_source=github&utm_medium=referral&utm_campaign=readme-en&utm_content=comparison-table-pro)**, or let your agent guide sign-in, payment, and setup:
 
 ```bash
 npx github:oil-oil/oil-cli install oil-ui-pro

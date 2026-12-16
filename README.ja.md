@@ -16,7 +16,7 @@ AI コーディングエージェント向けの総合 UI/UX デザインスキ�
 
 ## 主なワークフロー
 
-Oil UI は単なる比較生成ツールではありません。通常は 1 つの明確な方向性を推奨してそのまま実装まで進め、依頼された UI タスクに応じて以下のワークフローを切り替えます：
+DJ UI は単なる比較生成ツールではありません。通常は 1 つの明確な方向性を推奨してそのまま実装まで進め、依頼された UI タスクに応じて以下のワークフローを切り替えます：
 
 | ワークフロー | 内容 | エディション |
 | --- | --- | --- |
@@ -57,9 +57,9 @@ npx skills add oil-oil/oil-ui --skill oil-ui
   npx skills add oil-oil/oil-ui --skill oil-ui -a cursor
   npx skills add oil-oil/oil-ui --skill oil-ui -a codex
   ```
-- **DeepSeek Harness**：ネイティブプラグイン [dsh-oil-ui](https://github.com/oil-oil/dsh-oil-ui)（`dsh plugin --profile web add github:oil-oil/dsh-oil-ui`）を利用できます（無料版を同梱し、ローカルの Oil UI Pro も自動検出）。
+- **DeepSeek Harness**：ネイティブプラグイン [dsh-oil-ui](https://github.com/oil-oil/dsh-oil-ui)（`dsh plugin --profile web add github:oil-oil/dsh-oil-ui`）を利用できます（無料版を同梱し、ローカルの DJ UI Pro も自動検出）。
 - **手動導入**：`oil-oil/oil-ui` をクローンし、`SKILL.md` と `references/`・`assets/`・`scripts/` をエージェントのスキルフォルダ（例：`~/.claude/skills/oil-ui` や `.cursor/skills/oil-ui`）に配置してください。
-- *すでに Oil UI Pro をお持ちの場合*：オープンソース版は同時導入しないでください（同じ依頼を奪い合います）。
+- *すでに DJ UI Pro をお持ちの場合*：オープンソース版は同時導入しないでください（同じ依頼を奪い合います）。
 
 </details>
 
@@ -122,8 +122,8 @@ npx skills add oil-oil/oil-ui --full-depth --skill oil-motion-effect
 
 ### 5. 比較とガイド
 
-- **[UI デザインスキル 4 種の選び方](https://ui.oiloil.org/ja/guide/ui-design-skills-tested/?utm_source=github&utm_medium=referral&utm_campaign=readme-ja&utm_content=guide-benchmark)**：Oil UI、`frontend-design`、`UI UX Pro Max`、`Impeccable` を機能で比較し、同じ依頼から各スキルが作った元のページとスクリーンショットを公開。
-- **[客観比較ドキュメント：Oil UI vs. frontend-design vs. Impeccable vs. UI UX Pro Max](docs/comparisons/oil-ui-vs-frontend-design-impeccable-ui-ux-pro-max.md)**：バージョン・価格・依存関係・インストールコマンドを 1 つの機能表に整理。依存ゼロ、内蔵スタイルデータ、改善コマンドでは他のスキルが優位で、Oil UI が向かないケースも明記（Oil UI メンテナー執筆、2026-12-13 確認）。
+- **[UI デザインスキル 4 種の選び方](https://ui.oiloil.org/ja/guide/ui-design-skills-tested/?utm_source=github&utm_medium=referral&utm_campaign=readme-ja&utm_content=guide-benchmark)**：DJ UI、`frontend-design`、`UI UX Pro Max`、`Impeccable` を機能で比較し、同じ依頼から各スキルが作った元のページとスクリーンショットを公開。
+- **[客観比較ドキュメント：DJ UI vs. frontend-design vs. Impeccable vs. UI UX Pro Max](docs/comparisons/oil-ui-vs-frontend-design-impeccable-ui-ux-pro-max.md)**：バージョン・価格・依存関係・インストールコマンドを 1 つの機能表に整理。依存ゼロ、内蔵スタイルデータ、改善コマンドでは他のスキルが優位で、DJ UI が向かないケースも明記（DJ UI メンテナー執筆、2026-12-13 確認）。
 - **[既存プロジェクトの UI をロジックを壊さず刷新するガイド](https://ui.oiloil.org/ja/guide/existing-project-ui-renovation/?utm_source=github&utm_medium=referral&utm_campaign=readme-ja&utm_content=guide-renovation)**：ノイズ整理・レイアウト刷新・導線短縮の 3 ステップと、リポジトリ共通の `DESIGN.md` 抽出手法。
 - **[AI らしいテンプレ UI（AI Slop）を直す引き算チェックリスト](https://ui.oiloil.org/ja/guide/fix-ai-ui-slop/?utm_source=github&utm_medium=referral&utm_campaign=readme-ja&utm_content=guide-antislop)**：過剰な装飾バッジ、左端アクセントバー、三重ネストカード、架空 KPI の除去基準。
 - **エージェント＆用途別ガイド**：[Claude Code](https://ui.oiloil.org/ja/guide/claude-code-ui-design/?utm_source=github&utm_medium=referral&utm_campaign=readme-ja&utm_content=guide-claude) · [OpenAI Codex](https://ui.oiloil.org/ja/guide/codex-ui-design/?utm_source=github&utm_medium=referral&utm_campaign=readme-ja&utm_content=guide-codex) · [SaaS ランディングページ](https://ui.oiloil.org/ja/guide/landing-page-design/?utm_source=github&utm_medium=referral&utm_campaign=readme-ja&utm_content=guide-landing) · [管理画面・ワークスペース](https://ui.oiloil.org/ja/guide/dashboard-workspace-design/?utm_source=github&utm_medium=referral&utm_campaign=readme-ja&utm_content=guide-dashboard) · [仕組みと実例ガイド](https://ui.oiloil.org/ja/intro/?utm_source=github&utm_medium=referral&utm_campaign=readme-ja&utm_content=guide-intro)
@@ -135,9 +135,9 @@ npx skills add oil-oil/oil-ui --full-depth --skill oil-motion-effect
 
 ## オープンソース版と Oil UI Pro
 
-オープンソース版は新規ページを白紙から見栄えよく仕上げ、視覚レビューと軽量 UX ウォークスルーまで完結できます。既存プロジェクトの安全な刷新、複数ページにまたがる `DESIGN.md` ガバナンス、最大 3 回の 9/10 目標ディープポリッシュ、アートディレクション LP が必要な場合は **Oil UI Pro** をご検討ください。
+オープンソース版は新規ページを白紙から見栄えよく仕上げ、視覚レビューと軽量 UX ウォークスルーまで完結できます。既存プロジェクトの安全な刷新、複数ページにまたがる `DESIGN.md` ガバナンス、最大 3 回の 9/10 目標ディープポリッシュ、アートディレクション LP が必要な場合は **DJ UI Pro** をご検討ください。
 
-| 機能 | Oil UI（オープンソース版） | Oil UI Pro |
+| 機能 | DJ UI（オープンソース版） | DJ UI Pro |
 | --- | :---: | :---: |
 | デザイン方向性：カテゴリ設計、トーン、差別化方向、比較ページ | ✓ | ✓ |
 | ビジュアル設計：階層、タイポグラフィ、配色、余白、画像、スクロール演出 | ✓ | ✓ |
@@ -156,13 +156,13 @@ npx skills add oil-oil/oil-ui --full-depth --skill oil-motion-effect
 
 ### Pro に無料同梱：`oil-art-landing`
 
-通常のプロダクト UI や管理画面に加え、**Oil UI Pro** には専用コンパニオンスキル **`oil-art-landing`** が追加費用なしで同梱されます。デスクトップ＆モバイルアプリ向けの多彩なビジュアルアンカー（赤外線フィルム、極地氷河、X 線暗室、温室モンステラ、長虹ガラス、活版空押し、テラコッタ砂丘、光学氷塊、藍染絞りなど）と派生ルールを備え、3 方向の比較から前景レイヤー付きのリアルな Web ページ実装まで一貫対応します。**[20 件のインタラクティブ事例を見る →](https://ui.oiloil.org/ja/art-landing/?utm_source=github&utm_medium=referral&utm_campaign=readme-ja&utm_content=pro-art-landing)**
+通常のプロダクト UI や管理画面に加え、**DJ UI Pro** には専用コンパニオンスキル **`oil-art-landing`** が追加費用なしで同梱されます。デスクトップ＆モバイルアプリ向けの多彩なビジュアルアンカー（赤外線フィルム、極地氷河、X 線暗室、温室モンステラ、長虹ガラス、活版空押し、テラコッタ砂丘、光学氷塊、藍染絞りなど）と派生ルールを備え、3 方向の比較から前景レイヤー付きのリアルな Web ページ実装まで一貫対応します。**[20 件のインタラクティブ事例を見る →](https://ui.oiloil.org/ja/art-landing/?utm_source=github&utm_medium=referral&utm_campaign=readme-ja&utm_content=pro-art-landing)**
 
 <p align="center">
   <a href="https://ui.oiloil.org/ja/art-landing/?utm_source=github&utm_medium=referral&utm_campaign=readme-ja&utm_content=pro-art-landing"><img src="./assets/readme/art-landing.webp" width="100%" alt="Oil Art Landing 事例ハイライト：Kova、Aperture、Helixa、Serre、Bryo、Quicksilver、Succin、Duna などのデスクトップ＆モバイルビジュアル事例"></a>
 </p>
 
-**価格と導入：** Oil UI Pro は買い切り（**$19.99**・永久アップデート、画像生成 100 クレジット、`oil-art-landing` 無料同梱、`oil-motion-effect` 自動導入）。**[最新詳細・ご購入は ui.oiloil.org/ja/pro](https://ui.oiloil.org/ja/pro/?utm_source=github&utm_medium=referral&utm_campaign=readme-ja&utm_content=comparison-table-pro)**、または次のコマンドでエージェントの案内に沿ってログイン・決済・導入できます：
+**価格と導入：** DJ UI Pro は買い切り（**$19.99**・永久アップデート、画像生成 100 クレジット、`oil-art-landing` 無料同梱、`oil-motion-effect` 自動導入）。**[最新詳細・ご購入は ui.oiloil.org/ja/pro](https://ui.oiloil.org/ja/pro/?utm_source=github&utm_medium=referral&utm_campaign=readme-ja&utm_content=comparison-table-pro)**、または次のコマンドでエージェントの案内に沿ってログイン・決済・導入できます：
 
 ```bash
 npx github:oil-oil/oil-cli install oil-ui-pro
